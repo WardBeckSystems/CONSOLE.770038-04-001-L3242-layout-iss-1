@@ -1,0 +1,98 @@
+{
+ "drawing": "Consoles/1970-1979/77038 - 04-001 L3242 layout iss 1/1977 - 77038 - 77038-04-002 - CONSOLE AUDIO CONSOLE OUTLINE.jpg",
+ "version": 1,
+ "trace": "_traces/f532b58a05b0c411.svg",
+ "sheet": {
+  "number": "77038-04-002",
+  "title": "Console Audio Console Outline",
+  "dtype": "04",
+  "type": "layout",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [2000, 1294],
+  "mm": [431.8, 279.4],
+  "mm_per_px": 0.2159
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 0.0, 431.9, 279.2],
+ "outlines": {
+  "line": {"rings": 508, "straight": {"n": 5304, "mm": 14834.8}, "curved": {"n": 456, "mm": 661.5}},
+  "text": {"rings": 45, "straight": {"n": 438, "mm": 427.8}, "curved": {"n": 124, "mm": 175.8}},
+  "tb": {"rings": 23, "straight": {"n": 213, "mm": 228.1}, "curved": {"n": 42, "mm": 43.7}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [63.5, 170.8, 168.1, 232.3], "w": 104.7, "h": 61.5, "from": "ring"},
+  {"mm": [88.7, 219.8, 141.8, 231.2], "w": 53.1, "h": 11.4, "from": "ring"},
+  {"mm": [142.5, 204.8, 167.1, 216.8], "w": 24.6, "h": 12.0, "from": "ring"},
+  {"mm": [89.0, 205.1, 91.1, 216.5], "w": 2.2, "h": 11.4, "from": "ring"},
+  {"mm": [72.5, 187.2, 84.6, 204.7], "w": 12.1, "h": 17.5, "from": "ring"},
+  {"mm": [111.6, 187.2, 117.4, 204.7], "w": 5.8, "h": 17.5, "from": "ring"},
+  {"mm": [119.8, 187.2, 123.7, 204.7], "w": 3.9, "h": 17.5, "from": "ring"},
+  {"mm": [154.6, 187.2, 166.9, 195.8], "w": 12.3, "h": 8.6, "from": "ring"},
+  {"mm": [125.9, 175.5, 129.8, 185.2], "w": 3.9, "h": 9.7, "from": "ring"},
+  {"mm": [136.0, 175.5, 139.9, 185.1], "w": 3.9, "h": 9.6, "from": "ring"},
+  {"mm": [66.5, 175.5, 70.4, 185.1], "w": 3.9, "h": 9.6, "from": "ring"},
+  {"mm": [130.0, 175.5, 135.8, 185.1], "w": 5.8, "h": 9.6, "from": "ring"},
+  {"mm": [84.8, 175.5, 88.5, 185.0], "w": 3.7, "h": 9.5, "from": "ring"},
+  {"mm": [119.8, 175.4, 123.7, 185.0], "w": 3.9, "h": 9.7, "from": "ring"},
+  {"mm": [142.5, 175.5, 154.4, 185.0], "w": 11.9, "h": 9.5, "from": "ring"},
+  {"mm": [154.6, 175.4, 162.8, 185.0], "w": 8.2, "h": 9.7, "from": "ring"},
+  {"mm": [122.8, 112.9, 129.1, 117.2], "w": 6.3, "h": 4.3, "from": "ring"},
+  {"mm": [94.8, 113.3, 100.2, 117.0], "w": 5.4, "h": 3.7, "from": "ring"},
+  {"mm": [100.3, 113.3, 105.8, 117.0], "w": 5.5, "h": 3.7, "from": "ring"},
+  {"mm": [146.6, 112.7, 152.9, 117.0], "w": 6.3, "h": 4.3, "from": "ring"},
+  {"mm": [64.3, 108.4, 70.2, 110.8], "w": 5.8, "h": 2.4, "from": "ring"},
+  {"mm": [63.9, 92.2, 88.3, 102.3], "w": 24.4, "h": 10.1, "from": "ring"},
+  {"mm": [89.0, 92.2, 141.6, 102.1], "w": 52.7, "h": 9.9, "from": "ring"},
+  {"mm": [73.2, 82.7, 94.3, 89.2], "w": 21.2, "h": 6.5, "from": "ring"},
+  {"mm": [104.7, 83.1, 121.6, 86.8], "w": 16.8, "h": 3.7, "from": "ring"},
+  {"mm": [136.4, 83.1, 146.8, 86.8], "w": 10.4, "h": 3.7, "from": "ring"},
+  {"mm": [147.0, 83.1, 157.6, 86.8], "w": 10.6, "h": 3.7, "from": "ring"},
+  {"mm": [88.5, 67.4, 92.0, 81.0], "w": 3.5, "h": 13.6, "from": "ring"},
+  {"mm": [291.5, 71.5, 304.2, 80.7], "w": 12.7, "h": 9.3, "from": "ring"},
+  {"mm": [378.0, 28.7, 384.3, 31.5], "w": 6.3, "h": 2.8, "from": "ring", "in_title_block": true},
+  {"mm": [384.5, 28.7, 390.8, 31.5], "w": 6.3, "h": 2.8, "from": "ring", "in_title_block": true},
+  {"mm": [391.0, 28.7, 422.7, 31.5], "w": 31.7, "h": 2.8, "from": "ring", "in_title_block": true},
+  {"mm": [423.2, 28.7, 429.2, 31.5], "w": 6.0, "h": 2.8, "from": "ring", "in_title_block": true},
+  {"mm": [362.1, 19.6, 429.2, 28.1], "w": 67.1, "h": 8.4, "from": "ring", "words": ["WBS", "WAAD-DeCK systeMS"], "in_title_block": true},
+  {
+   "mm": [378.0, 6.9, 429.2, 19.6],
+   "w": 51.2,
+   "h": 12.7,
+   "from": "ring",
+   "words": ["WBS L3242  CONSOLE", "AUDIO CONSOLE OUTLINE"],
+   "in_title_block": true
+  },
+  {"mm": [362.1, 13.2, 377.8, 16.2], "w": 15.8, "h": 3.0, "from": "ring", "in_title_block": true},
+  {"mm": [362.1, 6.9, 377.8, 9.7], "w": 15.8, "h": 2.8, "from": "ring", "in_title_block": true},
+  {"mm": [362.1, 0.4, 377.8, 6.5], "w": 15.8, "h": 6.0, "from": "ring"},
+  {"mm": [378.3, 0.4, 384.3, 6.5], "w": 6.0, "h": 6.0, "from": "ring"},
+  {"mm": [384.7, 0.4, 416.3, 6.5], "w": 31.5, "h": 6.0, "from": "ring", "words": ["77038-04-002"]},
+  {"mm": [416.7, 0.4, 429.2, 6.5], "w": 12.5, "h": 6.0, "from": "ring"}
+ ],
+ "text": {
+  "words": 5,
+  "lines": [
+   {"mm": [366.2, 21.6, 427.3, 25.9], "text": "WBS WAAD-DeCK systeMS"},
+   {"mm": [383.0, 13.0, 425.1, 18.2], "text": "WBS L3242  CONSOLE"},
+   {"mm": [387.8, 8.6, 418.6, 12.0], "text": "AUDIO CONSOLE OUTLINE"},
+   {"mm": [388.4, 1.1, 413.2, 5.4], "text": "77038-04-002"}
+  ]
+ },
+ "title_block": {
+  "mm": [357.6, 7.4, 431.8, 31.5],
+  "from": "title-block words (training set)",
+  "text": ["WBS WAAD-DeCK systeMS", "WBS L3242  CONSOLE", "AUDIO CONSOLE OUTLINE"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** layout 77038-04-002, size B (assumed) 432 × 279 mm, 2000 × 1294 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–432 mm across, 0–279 mm up",
+  "- **Outlines:** line 508 rings, 5,304 straight (14,835 mm) / 456 curved (662 mm); text 45 rings, 438 straight (428 mm) / 124 curved (176 mm); tb 23 rings, 213 straight (228 mm) / 42 curved (43.7 mm)",
+  "- **Closed boxes:** 41 (8 in the title block); named: 77038-04-002",
+  "- **Words (OCR):** 5 in 4 lines: WBS WAAD-DeCK systeMS · WBS L3242  CONSOLE · AUDIO CONSOLE OUTLINE · 77038-04-002",
+  "- **Title block:** (358, 7)–(432, 32) mm: WBS WAAD-DeCK systeMS · WBS L3242  CONSOLE · AUDIO CONSOLE OUTLINE"
+ ]
+}
